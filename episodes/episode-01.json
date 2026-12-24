@@ -1,0 +1,47 @@
+{
+  "title": "Kayıp Mektup",
+  "season": 1,
+  "episode": 1,
+  "duration_seconds": 60,
+  "format": "9:16",
+  "visual_style": "3D animated cinematic; match the supplied six-character family reference",
+  "scenes": [
+    {
+      "time": "00:00-00:10",
+      "title": "Mektup bulunuyor",
+      "dialogue": "Bu mektup… dedemin el yazısı!",
+      "visual": "Curly dark-haired young man in cream hoodie opens the antique chest and holds a sealed aged envelope."
+    },
+    {
+      "time": "00:10-00:20",
+      "title": "Eski fotoğraf",
+      "dialogue": "Bu adamı dün evimizin önünde gördüm!",
+      "visual": "A sepia photograph of a mysterious man in a dark hat is pulled from the envelope."
+    },
+    {
+      "time": "00:20-00:30",
+      "title": "Büyüklerin tepkisi",
+      "dialogue": "Bu mektubun hiç açılmaması gerekiyordu…",
+      "visual": "Grey-haired grandmother with round glasses and elderly grandfather with white moustache react in fear."
+    },
+    {
+      "time": "00:30-00:40",
+      "title": "Kapıdaki fotoğraf",
+      "dialogue": "TAK! TAK! TAK!",
+      "visual": "A photograph slides under the dark wooden front door; tense blue night light."
+    },
+    {
+      "time": "00:40-00:50",
+      "title": "Aile gerçeği görüyor",
+      "dialogue": "Hayır… bu mümkün değil!",
+      "visual": "All six family members gather around the photograph and antique chest, shocked."
+    },
+    {
+      "time": "00:50-01:00",
+      "title": "Bizi bulmuşlar",
+      "dialogue": "Bizi bulmuşlar…",
+      "visual": "Close-up of the photograph with the handwritten message; mysterious silhouette outside; fade to black."
+    }
+  ],
+  "production_note": "The six source storyboard panels are available in the conversation workspace, but have not yet been committed as binary image assets to this repository. The locally rendered MP4 is a silent visual preview; dialogue, voice acting and music are not included."
+}
